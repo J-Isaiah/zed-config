@@ -35,5 +35,12 @@
     "bindings": {
       // Future insert mode bindings
     }
+  },
+  {
+  "context": "Editor && mode == full",
+  "bindings": {
+    "alt-shift-h": "pane::ActivatePreviousItem",
+    "alt-shift-l": "pane::ActivateNextItem"
   }
+}
 ]
