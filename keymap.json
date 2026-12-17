@@ -1,0 +1,38 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // Panels
+      "alt-u": "project_panel::ToggleFocus",
+      "alt-i": "agent::ToggleFocus",
+      "alt-o": "git_panel::ToggleFocus",
+      "alt-p": "workspace::CloseActiveDock",
+
+      // Pane navigation
+      "alt-h": "workspace::ActivatePaneLeft",
+      "alt-j": "workspace::ActivatePaneDown",
+      "alt-k": "workspace::ActivatePaneUp",
+      "alt-l": "workspace::ActivatePaneRight",
+      "alt-shift-p": "workspace::CloseAllDocks"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      // Tab navigation
+      "alt-shift-h": "pane::ActivatePreviousItem",
+      "alt-shift-l": "pane::ActivateNextItem",
+      "alt-m": "pane::CloseActiveItem",
+      "alt-shift-m": "pane::ReopenClosedItem",
+      "alt-n": "pane::SplitAndMoveRight",
+      "alt-shift-n": "pane::SplitAndMoveDown",
+      "alt-shift-j": "pane::JoinAll"
+    }
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // Future insert mode bindings
+    }
+  }
+]
