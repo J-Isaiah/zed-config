@@ -42,5 +42,14 @@
     "alt-shift-h": "pane::ActivatePreviousItem",
     "alt-shift-l": "pane::ActivateNextItem"
   }
+},
+{
+  "context": "ProjectPanel && not_editing",
+  "bindings": {
+    "n": "project_panel::NewFile",
+    "shift-n": "project_panel::NewDirectory",
+    "r": "project_panel::Rename",
+    "d": ["project_panel::Trash", {"skip_prompt": false}]
+  }
 }
 ]
