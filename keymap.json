@@ -2,7 +2,7 @@
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-s": "workspace::SaveAll",
+      "ctrl-s": "workspace::Save",
       // Panels
       "alt-u": "project_panel::ToggleFocus",
       "alt-i": "agent::ToggleFocus",
