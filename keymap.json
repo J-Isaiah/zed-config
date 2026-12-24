@@ -5,6 +5,7 @@
       // Panels
       "alt-u": "project_panel::ToggleFocus",
       "alt-i": "agent::ToggleFocus",
+      "alt-shift-i": "multi_workspace::ToggleWorkspaceSidebar",
       "alt-o": "git_panel::ToggleFocus",
       "alt-p": "workspace::CloseActiveDock",
       "alt-;": "terminal_panel::ToggleFocus",
@@ -32,24 +33,38 @@
   },
   {
     "context": "Editor && vim_mode == insert",
+    "bindings": {}
+  },
+  {
+    "context": "Editor && mode == full",
     "bindings": {
-      // Future insert mode bindings
+      "alt-shift-h": "pane::ActivatePreviousItem",
+      "alt-shift-l": "pane::ActivateNextItem"
     }
   },
   {
-  "context": "Editor && mode == full",
-  "bindings": {
-    "alt-shift-h": "pane::ActivatePreviousItem",
-    "alt-shift-l": "pane::ActivateNextItem"
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "n": "project_panel::NewFile",
+      "shift-n": "project_panel::NewDirectory",
+      "r": "project_panel::Rename",
+      "d": ["project_panel::Trash", {
+        "skip_prompt": false
+      }]
+    }
+  },
+  {
+    "context": "AgentPanel",
+    "bindings": {
+      "alt-shift-i": "multi_workspace::ToggleWorkspaceSidebar"
+    }
+  },
+  {
+    "context": "ThreadsSidebar",
+    "bindings": {
+      "alt-j": "menu::SelectNext",
+      "alt-k": "menu::SelectPrevious",
+      "alt-shift-i": "multi_workspace::ToggleWorkspaceSidebar"
+    }
   }
-},
-{
-  "context": "ProjectPanel && not_editing",
-  "bindings": {
-    "n": "project_panel::NewFile",
-    "shift-n": "project_panel::NewDirectory",
-    "r": "project_panel::Rename",
-    "d": ["project_panel::Trash", {"skip_prompt": false}]
-  }
-}
 ]
