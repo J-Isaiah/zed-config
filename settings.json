@@ -42,6 +42,9 @@
   "search": {
     "center_on_match": true
   },
+  "diff_view_style": "split",
+  "minimum_split_diff_width": 140,
+  "word_diff_enabled": true,
   "agent_servers": {
     "github-copilot-cli": {
       "type": "registry"
