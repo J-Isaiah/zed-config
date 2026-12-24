@@ -66,5 +66,14 @@
       "alt-k": "menu::SelectPrevious",
       "alt-shift-i": "multi_workspace::ToggleWorkspaceSidebar"
     }
+  },
+  {
+  "context": "Terminal",
+  "bindings": {
+    "alt-shift-h": "pane::ActivatePreviousItem",
+    "alt-shift-l": "pane::ActivateNextItem",
+    "alt-t": "terminal_panel::NewTerminal",
+    "alt-m": "pane::CloseActiveItem"
   }
+}
 ]
