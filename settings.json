@@ -6,7 +6,7 @@
 // To see all of Zed's default settings without changing your
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
-{
+  {
   "project_panel": {
     "dock": "right"
   },
@@ -29,6 +29,19 @@
     "trust_all_worktrees": true
   },
   "vim_mode": true,
+  "relative_line_numbers": "enabled",
+  "vertical_scroll_margin": 8,
+  "cursor_blink": false,
+  "sticky_scroll": {
+    "enabled": true
+  },
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware"
+  },
+  "search": {
+    "center_on_match": true
+  },
   "agent_servers": {
     "github-copilot-cli": {
       "type": "registry"
@@ -46,7 +59,7 @@
   "theme": {
     "mode": "dark",
     "light": "One Light",
-    "dark": "Ayu Dark",
+    "dark": "Ayu Dark"
   },
   "restore_on_startup": "empty_tab"
 }
